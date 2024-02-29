@@ -6,4 +6,4 @@
   - `duration`: The Duration in Seconds
 # Other Commands
 - `/patreon link`: Shows the link to the Developer Patreon
-- `/payreon members`: Shows the list of Patrons
+- `/patreon members`: Shows the list of Patrons
